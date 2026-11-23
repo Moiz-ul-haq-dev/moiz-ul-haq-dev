@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Moiz Ul Haq</h1>
 
 <h3 align="center">
-  Frontend Engineer | React.js | TypeScript | Next.js | UI Engineering
+  Frontend Engineer | React.js | TypeScript | Next.js | Data Engineering
 </h3>
 
 <p align="center">
