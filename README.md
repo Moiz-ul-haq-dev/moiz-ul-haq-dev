@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Moiz Ul Haq</h1>
 
 <h3 align="center">
-  Frontend Engineer | Full Stack | Next.js | TypeScript | SQL | Data Engineering
+  Software Engineer | React | Next.js | TypeScript | SQL | Data Engineering
 </h3>
 
 <p align="center">
   Software engineer from Lahore, Pakistan with a BS in Computer Science from UET Lahore.
-  I build responsive web apps, secure multi-tenant platforms and AI-powered features, and I am growing into data engineering with SQL, Python and ETL pipelines.
+  1.5+ years building production web apps, multi-tenant SaaS platforms and AI-powered features, now growing into data engineering with SQL, DuckDB and ETL pipelines.
 </p>
 
 <p align="center">
@@ -20,80 +20,87 @@
 ## 👨‍💻 About Me
 
 - 🎓 BS Computer Science, UET Lahore
-- 💼 Associate Software Engineer with experience across React, Next.js, Xano, Bubble.io and Node.js
-- 🔐 Built Microsoft OAuth SSO for a multi-tenant SaaS platform
-- 🤖 Integrated an AI co-pilot using the Anthropic Claude API and a Xano MCP server
-- 📊 Building data engineering skills with advanced SQL, Python, pandas and ETL pipelines
+- 💼 Software Engineer at Hashlogics/M2eViable
+- 🚀 8+ client-facing products shipped, from data modeling to production UI
+- 🔐 Built Microsoft OAuth SSO and module-level access control for a multi-tenant SaaS platform
+- 🤖 Built an AI co-pilot using an LLM API and an MCP server
+- 📊 Building data warehouses and ETL pipelines with SQL and DuckDB
 - 🤝 Open to remote frontend, full stack and data engineering roles
 
 ## 🛠️ Tech Stack
 
-**Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS, Chakra UI, Recharts
+**Languages:** TypeScript, JavaScript (ES6+), SQL
 
-**Backend and APIs:** Node.js, Express.js, Xano, REST APIs, OAuth and SSO, Stripe, SendGrid
+**Frontend:** React, Next.js, Tailwind CSS, Recharts
 
-**Data:** SQL (PostgreSQL, SQLite), Supabase, MongoDB, Python, pandas
+**Backend:** Node.js, Express.js, Xano, Firebase, Socket.IO, WebSockets, REST APIs
 
-**Tools:** Git, GitHub, Postman, Figma, Vite, Vercel, Sentry
+**Databases and Data:** Supabase, MongoDB, MySQL, DuckDB, Xano DB, Google Cloud Storage
 
-**Currently learning:** dbt, Airflow, Postgres-based pipelines
+**Tools:** Git, GitHub, GitLab, Vercel, Jira, VS Code
+
+**Methodologies:** Agile, Scrum
 
 ## 🚀 Full Stack Projects
 
-### 1. Compaytence | Multi-Tenant SaaS Platform
-- Built full Microsoft OAuth SSO across Azure app registration, Xano endpoints and a Next.js callback flow
-- Designed password reset flows that handle one email across multiple companies and roles
-- Developed XanoScript endpoints for auth, task management, module access requests and comments
-- Worked in a PR workflow against a staging branch
+### 1. Coffee C Futures Risk Dashboard | Real-Time Market Data Platform
+- Built a live financial time-series dashboard with Next.js, Supabase and Vercel
+- Integrated price data through scheduled cron jobs with session-aware date logic across market hours and timezones
+- Implemented volatility calculations and market-open detection for continuously updating data
+
+**Technologies:** Next.js, Supabase, Vercel, Cron Jobs
+
+### 2. Compaytence | Multi-Tenant SaaS Platform
+- Built type-safe backend endpoints in XanoScript for authentication and task management
+- Implemented module-level access control inside a multi-tenant data model
+- Built Microsoft OAuth Single Sign-On, including the backend callback endpoint and frontend session handling
 
 **Technologies:** Next.js, TypeScript, Xano, XanoScript, Microsoft OAuth
 
-### 2. AI Admin Co-Pilot
-- Integrated the Anthropic Claude API with a Xano MCP server so an LLM can pick the right tool for each question
-- Added token-based authentication and secure API communication
-- Built a real-time admin notification system with Xano Realtime WebSockets, using private per-admin channels
-- Integrated Sentry error tracking with user context
+### 3. DealDetails | Admin Dashboard with AI Co-Pilot
+- Built a real-time WebSocket notification system with private channels per user
+- Integrated the notifications with a realtime backend
+- Built an AI co-pilot chatbot by connecting an LLM API to the dashboard through an MCP server
 
-**Technologies:** React, Vite, JavaScript, Anthropic Claude API, Xano, MCP, Sentry
+**Technologies:** React, Vite, WebSockets, Xano Realtime, LLM API, MCP
 
-### 3. CalcWise | Finance Calculators
-- Built a finance calculator site with interactive charts for US search traffic
-- Focused on fast, responsive pages and clean UI
-- Deployed on Vercel
+## 📦 Shipped Client Products
 
-**Technologies:** Next.js, Tailwind CSS, Recharts, Vercel
+### Haployee | Employee Gifting and Recognition Platform
+- Built automated recognition workflows with Stripe billing and calendar sync
+- Helped reduce missed birthdays to near zero and cut gift-selection time by 70%
+
+### Verilo | AI-Based Insights Platform
+- Built 6+ GPT-powered insight modules for Amazon sellers and sourcing professionals
+- Supported two languages and helped cut market research time by 80%
+
+### FinEase | AI-Powered Invoicing and Accounting
+- Built a GDPR-compliant invoicing system with Stripe Connect and SEPA integrations
+- Added an AI invoice assistant; the platform automated 75% of invoicing work with 99.9% uptime
+
+### Bombastic | Home Swap and Booking Marketplace
+- Built booking and payment flows and the listings architecture for a two-sided marketplace
+- Supported a launch with 500+ live listings and a 90% booking-flow completion rate
 
 ## 📊 SQL and Data Engineering Projects
 
-### 1. Coffee Risk Engine | Market Data Pipeline
-- Built a scheduled pipeline that polls Coffee C futures prices and stores them in Supabase (Postgres)
-- Added session-aware date logic based on ICE market hours and backfilled a `session_date` column
-- Calculated volatility metrics and served them on a Next.js dashboard
+Hands-on projects using real-world job market data. Full repository: [SQL_Data_Engineering_Projects](https://github.com/Moiz-ul-haq-dev/SQL_Data_Engineering_Projects)
 
-**Technologies:** Next.js, Supabase, PostgreSQL, Cron, Vercel
+### 1. Data Engineer Job Market Analysis | SQL
+- Identified the most in-demand Data Engineering skills from real job postings
+- Compared median salaries across technical skills
+- Built a scoring approach to find optimal skills based on demand and salary
+- Analyzed relationships between job postings, companies and skills
 
-### 2. CSV to SQLite ETL Pipeline
-- Cleaned messy CSV data with pandas and loaded it into SQLite
-- Compared replace vs append load strategies
+**Technologies:** SQL, DuckDB, VS Code | [Documentation](https://github.com/Moiz-ul-haq-dev/SQL_Data_Engineering_Projects/blob/main/1_EDA/README.md)
 
-**Technologies:** Python, pandas, SQLite
+### 2. Data Warehouse and Mart Build | Production ETL Pipeline
+- Designed a star schema data warehouse
+- Built ETL that extracts CSV files from Google Cloud Storage and loads them
+- Created analytical data marts for flat queries, skill demand and priority job tracking
+- Implemented incremental updates with SQL MERGE, plus data validation and idempotency
 
-### 3. Robust ETL with Error Handling
-- Extended the pipeline with try/except handling, a rejects file, logging and upserts for safe reruns
-
-**Technologies:** Python, pandas, SQLite
-
-### 4. Employee Sync System | Data Sync and Reliability
-- Debugged an HR data sync: fixed race conditions and a filtering bug, and added job tracking
-- Deduplicated scheduled email notifications
-
-**Technologies:** Bubble.io, SendGrid, REST APIs
-
-### 5. SQL Practice Lab | Analytics Queries
-- Solved problems with joins, UNION, GROUP BY, subqueries, CTEs and window functions
-- Practiced on PostgreSQL and SQLite
-
-**Technologies:** PostgreSQL, SQLite
+**Technologies:** SQL, DuckDB, Google Cloud Storage, Git and GitHub | Folder: `2_DW_Mart_Build/`
 
 ## 📫 Connect With Me
 
