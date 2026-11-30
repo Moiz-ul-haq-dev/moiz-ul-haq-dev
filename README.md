@@ -100,7 +100,7 @@ Hands-on projects using real-world job market data. Full repository: [SQL_Data_E
 - Created analytical data marts for flat queries, skill demand and priority job tracking
 - Implemented incremental updates with SQL MERGE, plus data validation and idempotency
 
-**Technologies:** SQL, DuckDB, Google Cloud Storage, Git and GitHub | [Documentation](https://github.com/Moiz-ul-haq-dev/SQL_Data_Engineering_Projects/blob/main/2_DW_Mart_Build/README.md)
+**Technologies:** SQL, DuckDB, Google Cloud Storage, Git and GitHub | [Documentation](https://github.com/Moiz-ul-haq-dev/SQL_Data_Engineering_Projects/blob/main/2_WH_Mart_Build/README.md)
 
 ## 📫 Connect With Me
 
