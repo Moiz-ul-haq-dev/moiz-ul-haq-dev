@@ -1,13 +1,12 @@
-
 <h1 align="center">Hi 👋, I'm Moiz Ul Haq</h1>
 
 <h3 align="center">
-  Frontend Engineer | React.js | TypeScript | Next.js | Data Engineering
+  Frontend Engineer | Full Stack | Next.js | TypeScript | SQL | Data Engineering
 </h3>
 
 <p align="center">
-  Software developer from Pakistan with a Bachelor's degree in Computer Science from UET Lahore.
-  I enjoy building responsive web applications, interactive user interfaces, and practical software solutions.
+  Software engineer from Lahore, Pakistan with a BS in Computer Science from UET Lahore.
+  I build responsive web apps, secure multi-tenant platforms and AI-powered features, and I am growing into data engineering with SQL, Python and ETL pipelines.
 </p>
 
 <p align="center">
@@ -20,78 +19,81 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 BS Computer Science graduate from UET Lahore.
-- 💼 Experience developing web applications using React, Next.js, and modern JavaScript technologies.
-- 🧩 Worked on dashboards, REST API integrations, authentication, and AI-powered application features.
-- 🔐 Built Microsoft OAuth SSO and integrated an AI co-pilot using the Anthropic Claude API and Xano MCP.
-- 🎨 Interested in UI engineering, responsive design, interactive components, and translating designs into functional interfaces.
-- 🌱 Currently strengthening my Data Engineering skills through Python, SQL, and hands-on projects.
-- 🤝 Open to collaborating on meaningful software development projects.
+- 🎓 BS Computer Science, UET Lahore
+- 💼 Associate Software Engineer with experience across React, Next.js, Xano, Bubble.io and Node.js
+- 🔐 Built Microsoft OAuth SSO for a multi-tenant SaaS platform
+- 🤖 Integrated an AI co-pilot using the Anthropic Claude API and a Xano MCP server
+- 📊 Building data engineering skills with advanced SQL, Python, pandas and ETL pipelines
+- 🤝 Open to remote frontend, full stack and data engineering roles
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Frontend Development**
-- JavaScript, TypeScript
-- React.js, Next.js
-- HTML5, CSS3
-- Tailwind CSS, Chakra UI
-- Responsive UI Development
+**Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS, Chakra UI, Recharts
 
-**Backend & APIs**
-- Node.js, Express.js
-- REST API Development
-- MongoDB, SQL
-- Authentication & OAuth
-- API Integrations
+**Backend and APIs:** Node.js, Express.js, Xano, REST APIs, OAuth and SSO, Stripe, SendGrid
 
-**Tools & Platforms**
-- Git & GitHub
-- Postman
-- Figma
-- Xano
-- Vite
+**Data:** SQL (PostgreSQL, SQLite), Supabase, MongoDB, Python, pandas
 
-**Currently Learning**
-- Python for Data Engineering
-- Data Processing with Pandas
-- SQL and Database Fundamentals
-- ETL Pipelines
+**Tools:** Git, GitHub, Postman, Figma, Vite, Vercel, Sentry
 
-## 🚀 Selected Projects
+**Currently learning:** dbt, Airflow, Postgres-based pipelines
 
-### 1. AI-Powered Admin Co-Pilot
-- Integrated Anthropic Claude API with a Xano MCP server.
-- Developed tools that allow an LLM to select appropriate actions based on user questions.
-- Worked on token-based authentication and secure API communication.
-- Built the AI co-pilot into a React-based admin dashboard.
+## 🚀 Full Stack Projects
 
-**Technologies:** React, Vite, JavaScript, Anthropic Claude API, Xano, MCP
+### 1. Compaytence | Multi-Tenant SaaS Platform
+- Built full Microsoft OAuth SSO across Azure app registration, Xano endpoints and a Next.js callback flow
+- Designed password reset flows that handle one email across multiple companies and roles
+- Developed XanoScript endpoints for auth, task management, module access requests and comments
+- Worked in a PR workflow against a staging branch
 
-### 2. Mindful Kids VR
-- Developed a virtual reality learning experience focused on social and emotional learning for children.
-- Worked with Unity and interactive VR environments.
-- Contributed to the supporting web-based administration system.
+**Technologies:** Next.js, TypeScript, Xano, XanoScript, Microsoft OAuth
 
-**Technologies:** Unity, C#, JavaScript, Node.js, Socket.IO, Next.js
+### 2. AI Admin Co-Pilot
+- Integrated the Anthropic Claude API with a Xano MCP server so an LLM can pick the right tool for each question
+- Added token-based authentication and secure API communication
+- Built a real-time admin notification system with Xano Realtime WebSockets, using private per-admin channels
+- Integrated Sentry error tracking with user context
 
-### 3. Saborea
-- Developed a web application with interactive map-based functionality.
-- Worked on frontend components and backend API integration.
-- Used MongoDB Atlas for application data.
+**Technologies:** React, Vite, JavaScript, Anthropic Claude API, Xano, MCP, Sentry
 
-**Technologies:** React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB
+### 3. CalcWise | Finance Calculators
+- Built a finance calculator site with interactive charts for US search traffic
+- Focused on fast, responsive pages and clean UI
+- Deployed on Vercel
 
-## 💼 Professional Experience
+**Technologies:** Next.js, Tailwind CSS, Recharts, Vercel
 
-**Software Development**
-- Developed and maintained web application features using React, Next.js, and modern JavaScript technologies.
-- Integrated REST APIs, authentication systems, and third-party services.
-- Worked on AI-powered application features and dashboard functionality.
+## 📊 SQL and Data Engineering Projects
 
-**Web Development Internship**
-- Worked with React.js, Next.js, Chakra UI, and Tailwind CSS.
-- Integrated REST APIs and contributed to frontend development.
-- Gained practical experience working with development teams and application workflows.
+### 1. Coffee Risk Engine | Market Data Pipeline
+- Built a scheduled pipeline that polls Coffee C futures prices and stores them in Supabase (Postgres)
+- Added session-aware date logic based on ICE market hours and backfilled a `session_date` column
+- Calculated volatility metrics and served them on a Next.js dashboard
+
+**Technologies:** Next.js, Supabase, PostgreSQL, Cron, Vercel
+
+### 2. CSV to SQLite ETL Pipeline
+- Cleaned messy CSV data with pandas and loaded it into SQLite
+- Compared replace vs append load strategies
+
+**Technologies:** Python, pandas, SQLite
+
+### 3. Robust ETL with Error Handling
+- Extended the pipeline with try/except handling, a rejects file, logging and upserts for safe reruns
+
+**Technologies:** Python, pandas, SQLite
+
+### 4. Employee Sync System | Data Sync and Reliability
+- Debugged an HR data sync: fixed race conditions and a filtering bug, and added job tracking
+- Deduplicated scheduled email notifications
+
+**Technologies:** Bubble.io, SendGrid, REST APIs
+
+### 5. SQL Practice Lab | Analytics Queries
+- Solved problems with joins, UNION, GROUP BY, subqueries, CTEs and window functions
+- Practiced on PostgreSQL and SQLite
+
+**Technologies:** PostgreSQL, SQLite
 
 ## 📫 Connect With Me
 
